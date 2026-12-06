@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=deadpool
+Description=minimal deadpool boot splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/deadpool
+ScriptFile=/usr/share/plymouth/themes/deadpool/deadpool.script
